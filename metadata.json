@@ -1,0 +1,6 @@
+{
+  "name": "دفتر الجداول",
+  "description": "تطبيق جداول ذكية محلي على أندرويد باللغة العربية مع معادلات حسابية، بحث، فرز، وتصدير CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
